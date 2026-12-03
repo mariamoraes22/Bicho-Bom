@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #26293a;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #00a896;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 1.3rem;
+    color: #a8dadc;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    font-size: 1rem;
+    color: #a8dadc;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.container p {
+    color: #e0fbfc;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+/* Painel azul-claro para formulários e menus */
+.formulario,
+.container form {
+    background-color: #a8dadc;
+    padding: 28px;
+    border-radius: 22px;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    margin-bottom: 20px;
+}
+
+/* Evita caixa dupla quando o form já está dentro de .formulario */
+.formulario form {
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    margin-bottom: 0;
+}
+
+.formulario h2,
+.formulario h3 {
+    text-align: center;
+    color: #26293a;
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    color: #26293a;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin: 14px 0 6px;
+    padding-left: 5px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px 15px;
+    border-radius: 15px;
+    border: none;
+    background-color: #ffffff;
+    color: #26293a;
+    font-size: 0.95rem;
+    outline: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+input[type="file"] {
+    padding: 9px 12px;
+    cursor: pointer;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #00a896;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+}
+
+button:hover {
+    background-color: #028090;
+    transform: scale(1.02);
+}
+
+/* Links estilizados como botões nos menus (index.php / index_tutor.php) */
+.container > a {
+    display: inline-block;
+    width: 100%;
+    max-width: 340px;
+    padding: 12px 20px;
+    background-color: #00a896;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    border-radius: 25px;
+    transition: background 0.2s, transform 0.15s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.container > a:hover {
+    background-color: #028090;
+    transform: scale(1.02);
+}
+
+/* Links dentro de .formulario ou .rodape */
+.formulario a,
+.rodape a {
+    text-decoration: none;
+    color: #a8dadc;
+    font-weight: 700;
+}
+
+.formulario a button {
+    margin-top: 12px;
+    background-color: #26293a;
+}
+
+.formulario a button:hover {
+    background-color: #1b1d2a;
+}
+
+.rodape {
+    margin-top: 15px;
+    font-size: 0

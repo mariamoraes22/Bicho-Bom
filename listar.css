@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #26293a;
+    color: #00a896;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #00a896;
+    font-weight: 800;
+}
+
+header .subtitulo {
+    font-size: 1.2rem;
+    color: #a8dadc;
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+/* Caixa azul-clara mais larga para caber os cards lado a lado */
+.painel-principal {
+    background-color: #a8dadc;
+    width: 95%;
+    max-width: 1100px;
+    min-height: 500px;
+    border-radius: 22px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.painel-principal h2 {
+    text-align: center;
+    color: #26293a;
+    margin-bottom: 18px;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.barra-pesquisa {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.barra-pesquisa input {
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: none;
+    width: 280px;
+    outline: none;
+    color: #26293a;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.barra-pesquisa button {
+    background-color: #00a896;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.barra-pesquisa button:hover {
+    background-color: #028090;
+}
+
+/* Cards lado a lado e centralizados quando houver poucos itens */
+.grid-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Card Branco Individual */
+.card {
+    background-color: #ffffff;
+    width: 260px;
+    max-width: 100%;
+    border-radius: 20px;
+    padding: 22px 18px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card h3 {
+    color: #00a896;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.card .descricao {
+    color: #5c7a7c;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 14px;
+}
+
+.card .info-destaque {
+    color: #26293a;
+    font-size: 0.88rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.card .preco {
+    color: #00a896;
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin-top: 4px;
+}
+
+.rodape-painel {
+    text-align: center;
+    margin-top: auto;
+}
+
+.botao-voltar {
+    display: inline-block;
+    background-color: #26293a;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 60px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    transition: opacity 0.2s;
+}
+
+.botao-voltar:hover {
+    opacity: 0.85;
+}
+
+.aviso-vazio {
+    width: 100%;
+    text-align: center;
+    color: #26293a;
+    font-weight: 600;
+    padding: 40px 0;
+}
+
+.botao-selecionar {
+    display: inline-block;
+    margin-top: 14px;
+    background-color: #00a896;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 8px 22px;
+    border-radius: 20px;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.botao-selecionar:hover {
+    background-color: #028090;
+    transform: scale(1.03);
+}

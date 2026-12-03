@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro Tutor - Bicho Bom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Bicho Bom</h1>
+        <h2>Cadastro Tutor</h2>
+
+        <form action="cadastro_tutor.php" method="post">
+
+            <label>Nome:</label>
+            <input type="text" name="nome" required>
+
+            <label>CPF:</label>
+            <input type="text" name="cpf" placeholder="000.000.000-00" maxlength="14" required>
+
+            <label>E-mail:</label>
+            <input type="email" name="email" required>
+
+            <label>Telefone:</label>
+            <input type="text" name="telefone" placeholder="(00) 00000-0000" required>
+
+            <label>Endereço:</label>
+            <input type="text" name="endereco" placeholder="Rua, número, bairro..." required>
+
+            <label>Senha:</label>
+            <input type="password" name="senha" required>
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+
+        <p>Já possui cadastro?</p>
+        <a href="login.html">Fazer login</a>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicho Bom | PET Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+    <div class="container">
+
+
+        <h1>Bicho Bom</h1>
+        <p class="subtitulo">O PET Shop na qual você encontra os melhores serviços para o seu amigo de estimação!</p>
+
+
+        <div class="formulario">
+
+
+            <h2>Bicho Bom</h2>
+            <h3>PETS Cadastrados</h3>
+
+
+            <form action="cadastrar.php" method="POST"
+            enctype="multipart/form-data"> 
+
+
+
+                <label for="nome">Nome do PET:</label>
+                <input type="text" id="nome_pet" name="nome_pet"
+                       placeholder="Ex.: Thor" required>
+
+                 <label for="imagem">Imagem do PET:</label>
+                <input type="file" id="imagem" name="imagem" accept="image/*" required>
+
+
+                <label for="idade">Idade do PET:</label>
+                <select id="idade_pet" name="idade_pet" required>
+                    <option value="">Selecione a idade</option>
+                    <option value="Filhote">Filhote</option>
+                    <option value="Adulto">Adulto</option>
+                    <option value="Idoso">Idoso</option>
+                </select>
+
+                <label for="raca">Raça do PET:</label>
+                <select id="raca_pet" name="raca_pet" required>
+                    <option value="">Selecione a raça</option>
+                    <option value="Gato - Persa">Gato - Persa</option>
+                    <option value="Gato - Siamês">Gato - Siamês</option>
+                    <option value="Gato - Maine Coon">Gato - Maine Coon</option>
+                    <option value="Cachorro - Vira-lata">Cachorro - Vira-lata</option>
+                    <option value="Cachorro - Shih Tzu">Cachorro - Shih Tzu</option>
+                    <option value="Cachorro - Golden Retriever">Cachorro - Golden Retriever</option>
+                    <option value="Outro">Outro</option>
+                </select>
+
+                <label for="tutor">Tutor do PET:</label>
+                <input type="text" id="tutor_pet" name="tutor_pet"
+                       placeholder="Ex.: Maria Silva" required>
+
+
+                <button type="submit">Cadastrar PET</button>
+             </form>
+             <a href="listar.php"><button>Ver PETS</button></a>
+             <br>
+                <a href="index.php"><button>Voltar</button></a>
+        </div>
+
+
+        <p class="rodape">Bicho Bom © 2026 | PET Shop</p>
+
+
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #26293a;
+    color: #00a896;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #00a896;
+    font-weight: 800;
+}
+
+header .subtitulo {
+    font-size: 1.2rem;
+    color: #a8dadc;
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+.painel-cadastro {
+    background-color: #a8dadc;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 22px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.alerta {
+    padding: 10px 15px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+}
+
+.alerta.sucesso {
+    background-color: #ffffff;
+    color: #00a896;
+}
+
+.alerta.erro {
+    background-color: #ffe5e5;
+    color: #e63946;
+}
+
+.form-servico {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo label {
+    color: #26293a;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding-left: 5px;
+}
+
+.campo input,
+.campo textarea {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    padding: 11px 15px;
+    font-size: 0.95rem;
+    color: #26293a;
+    outline: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.campo textarea {
+    resize: none;
+}
+
+.linha-dupla {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.botao-salvar {
+    background-color: #00a896;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.botao-salvar:hover {
+    background-color: #028090;
+    transform: scale(1.02);
+}
+
+.rodape-painel {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.botao-voltar {
+    display: inline-block;
+    background-color: #26293a;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 60px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    transition: opacity 0.2s;
+}
+
+.botao-voltar:hover {
+    opacity: 0.85;
+}

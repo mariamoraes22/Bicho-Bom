@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro - Bicho Bom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Bicho Bom</h1>
+        <h2>Cadastro Funcionário</h2>
+
+        <form action="cadastro_funcionario.php" method="post">
+
+            <label>Nome:</label>
+            <input type="text" name="nome" required>
+
+            <label>E-mail:</label>
+            <input type="email" name="email" required>
+
+            <label>Senha:</label>
+            <input type="password" name="senha" required>
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+
+        <p>Já possui cadastro?</p>
+        <a href="login.html">Fazer login</a>
+
+    </div>
+
+</body>
+</html>
